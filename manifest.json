@@ -8,12 +8,12 @@
   "description": "A premium arcade gaming app with multiplayer and voice chat.",
   "icons": [
     {
-      "src": "https://cdn-icons-png.flaticon.com/512/3022/3022558.png",
+      "src": "icon.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "https://cdn-icons-png.flaticon.com/512/3022/3022558.png",
+      "src": "icon.png",
       "sizes": "512x512",
       "type": "image/png"
     }
