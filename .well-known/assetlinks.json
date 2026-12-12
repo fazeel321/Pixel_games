@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.fazeel321.twa",
+        "sha256_cert_fingerprints": ["DA:9B:56:24:10:21:75:F2:27:78:77:DA:B1:40:F6:A5:A5:7A:9E:0E:10:A7:43:EB:9B:1C:51:3C:10:13:EE:25"]
+      }
+    }]
