@@ -1,0 +1,11 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "fazeel321.github",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "fazeel321.github",
+  "start_url": "/",
+  "theme_color": "#05060f"
+}
